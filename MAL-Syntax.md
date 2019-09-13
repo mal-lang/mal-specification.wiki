@@ -18,7 +18,7 @@ asset is translated into a java class.
 
 # Basic MAL Example
 
-MAL, like other languages, has its own syntax and alphabet of symbols. As shown in the example, the school computer lab  (system) covers a domain with the following assets: User (Student, Teacher), Computer, and Firewall. Each asset may have attack or defense steps, and can have associations between each other. The MAL symbols can be seen below, The  associations between assets follow the structure of UML class diagrams, where associations are bound to types with cardinalities.
+MAL, like other languages, has its own syntax and alphabet of symbols. Each asset may have attack or defense steps, and can have associations between each other. The MAL symbols can be seen below. The  associations between assets follow the structure of UML class diagrams, where associations are bound to types with cardinalities.
 
 ```
 category User {
