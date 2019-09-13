@@ -3,11 +3,11 @@ The compiler generates Java code from the MAL specification. More details regard
 | Assertion method | Description
 | --- | --- |
 | assertUncompromised() | Check for unsuccessful compromise of the attack step.
-| assertUncompromisedFrom(parent) | Check for unsuccessful compromise of the attack step from the specified \textit{parent} attack step.
+| assertUncompromisedFrom(parent) | Check for unsuccessful compromise of the attack step from the specified parent attack step.
 | assertCompromisedInstantaneously() | Check for successful and immediate compromise of the attack step.
 | assertCompromisedWithEffort() | Check for successful compromise of the attack step but only after some effort/time is spent.
-| assertCompromisedInstantaneouslyFrom() | Same as \textit{assertCompromisedInstantaneously} from specified parent attack step.
-| assertCompromisedWithEffortFrom() | Same as \textit{assertCompromisedWithEffort} from specified parent attack step.
+| assertCompromisedInstantaneouslyFrom() | Same as assertCompromisedInstantaneously from specified parent attack step.
+| assertCompromisedWithEffortFrom() | Same as assertCompromisedWithEffort from specified parent attack step.
 
 ```
 java -cp mal-compiler-0.0.X.jar se.kth.mal.Master -i <input_path>  
