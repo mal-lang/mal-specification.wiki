@@ -17,6 +17,9 @@ asset is translated into a java class.
 * **association** Association is similar to UML association. It is a connection between two assets, and the name of the association is written near the asset. The multiplicity of a composite association can be [1..1], [1..*] or [*..*] on the composite end.
 
 # Basic MAL Example
+
+MAL, like other languages, has its own syntax and alphabet of symbols. As shown in the example, the school computer lab  (system) covers a domain with the following assets: User (Student, Teacher), Computer, and Firewall. Each asset may have attack or defense steps, and can have associations between each other. The MAL symbols can be seen below, The  associations between assets follow the structure of UML class diagrams, where associations are bound to types with cardinalities.
+
 ```
 category User {
     asset UserAccount {
@@ -89,3 +92,10 @@ associations {
 | X+.A | Transitive operator | It can be used to refer many attack steps without writing all of them.
 |  +> | Add operator | This happens to the child asset. One attack step (e.g. access) under the child asset leads to its specific attack steps besides its corresponding attack step of the parent asset.
 | TTC | Time-To-Compromise | TTC is a probability distribution reflects an attacker's ability of compromising an asset. Attack steps can have a TTC to execute. the MAL simulations calculate/aggregate TTC for models/scenarios.
+
+# Probability Distributions
+Some attack steps have probability distributions to express their uncertainties. MAL has four probability distributions to choose from:
+* ExponentialDistribution
+* UniformDistribution
+* GammaDistribution
+* BernoulliDistribution
