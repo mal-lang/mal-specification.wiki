@@ -99,3 +99,11 @@ Some attack steps have probability distributions to express their uncertainties.
 * UniformDistribution
 * GammaDistribution
 * BernoulliDistribution
+
+# MAL Coding Standard
+MAL specification follows a coding standard similar to Java. Please consider the following coding standard when creating your MAL language.
+* Asset names start with a capital letter
+* Attack steps are following camelCase
+* Role names are lower case
+* Comments in MAL files can be introduced by "//"
+* It is recommended that asset names are not repeated in the attack step
