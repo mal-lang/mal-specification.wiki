@@ -71,3 +71,21 @@ associations {
     Folder [folder] 1 <-- Contains --> * [subFolder] Folder
 }
 ```
+
+# MAL Symbols
+
+| Symbol | Meaning | Description |
+| --- | --- | --- |
+| --> | Leads to | The successful compromise of this attack step allows the attacker to consequently compromise further attack steps. |
+| \| | OR | An OR attack step A can be reached if any of the attack steps which refers to A is reached.
+| & | AND | An AND attack step A can be reached only if all of the attack steps which refer to A are reached.
+| \# | Defense | As opposed to attack steps defences are boolean. A defense step represent the countermeasure of an attack step (e.g., passwordBruteForce attack step can be defended by twoFactorAuthentications defense step). While declaring an asset, it is possible to either enable or disable a defense step by setting the defense step to either TRUE or FALSE.
+| E | Existence | This symbol is related to $<$-- operator. It is used when the existence of a connected/associated asset must be checked. It acts like a defense but the boolean value is automatically assigned based on the existence of the asset. The example can be seen in Appendix, the firewallProtected attack step under \texttt{Computer} asset.
+| 3 | Non-existence | It is the same as above but this time a check for non-existence is being made (i.e. when the associated asset does not exist, the boolean value will be true).
+| [ ]  | TypeOf | Reaching an attack step that traverses a set of assets can now be further specified by child asset if a parent asset has been extended. For example, if Dataflow has children assets Inbound and Outbound, we specify as dataflows[Outbound] 
+| \/ | Union | Union operations of same-typed sets. 
+|  \/ | Intersection | Intersection operations on same-typed sets.
+| X.A | Collect operator | Attack step A of the asset X is referenced. Other asset X is referenced to reach the attack step A.
+| X+.A | Transitive operator | It can be used to refer many attack steps without writing all of them.
+|  +> | Add operator | This happens to the child asset. One attack step (e.g. access) under the child asset leads to its specific attack steps besides its corresponding attack step of the parent asset.
+| TTC | Time-To-Compromise | TTC is a probability distribution reflects an attacker's ability of compromising an asset. Attack steps can have a TTC to execute. the MAL simulations calculate/aggregate TTC for models/scenarios.
