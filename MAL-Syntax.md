@@ -15,3 +15,59 @@ asset is translated into a java class.
 * **rationale** This keyword is used by developers of MAL specification. It tells MAL writers why the attack step is used and other related information.
 
 * **association** Association is similar to UML association. It is a connection between two assets, and the name of the association is written near the asset. The multiplicity of a composite association can be [1..1], [1..*] or [*..*] on the composite end.
+
+# Basic MAL Example
+```
+category User {
+    asset UserAccount {
+        | impersonate
+            -> compromise
+        | compromise 
+            -> computer.stealSecret
+    }
+}
+category Hardware {
+    asset Computer {
+        & compromise
+            -> communicate,
+                folder.subFolder+.accessFolder
+        | communicate
+            -> connect
+        | authenticate
+            -> compromise
+        | vulnerability
+            -> compromise
+        & access
+            -> compromise
+        | connect
+            -> access
+        | stealSecret
+            -> compromise
+        | firewallBypass
+            -> firewall.bypass
+        E firewall
+            <- firewall
+            -> access
+    }
+    asset Firewall {
+        & bypass [probability]
+            -> computer.access
+        # protected
+            -> bypass
+    }
+    asset Folder {
+        | accessFolder
+            -> findCredentials
+        | findCredentials
+    }
+}
+
+associations {
+    Computer [studentComputer] 1-* <-- Use --> 1 [student] UserAccount
+    Computer [teacherComputer] 1 <-- Use --> 1 [teacher] UserAccount
+    Computer [computer] 1-* <-- Use --> 1-* [person] UserAccount
+    Computer [computer] * <-- Protect --> 1 [firewall] Firewall
+    Computer [computer] * <-- Contains --> * [folder] Folder
+    Folder [folder] 1 <-- Contains --> * [subFolder] Folder
+}
+```
