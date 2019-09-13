@@ -1,4 +1,4 @@
-The compiler generates Java code from the MAL specification. More details regarding compilation can be found in the MAL Compiler User Guide and in the GIT repository~\footnote{https://github.com/mal-lang}. MAL is compiled with the following commands:
+The compiler generates Java code from the MAL specification. More details regarding compilation can be found in the MAL Compiler User Guide and in the [GIT repository](https://github.com/mal-lang). MAL is compiled with the following commands:
 
 | Assertion method | Description
 | --- | --- |
