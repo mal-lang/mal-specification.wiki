@@ -1,3 +1,7 @@
+# Versioning
+
+This page documents the syntax for the legacy compiler. The documentation for the current foreseeti compiler can be found [here](https://github.com/mal-lang/mal-documentation/wiki/MAL-Syntax).
+
 # Language Constituents
 
 The following are commonly used keywords in writing MAL specification:
