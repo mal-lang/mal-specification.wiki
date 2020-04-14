@@ -1,3 +1,8 @@
+# Versioning
+_This page documents instructions for the legacy compiler. The documentation for the current foreseeti compiler can be found [here](https://github.com/mal-lang/mal-documentation/wiki/Compiling)._
+
+***
+
 The compiler generates Java code from the MAL specification. More details regarding compilation can be found in the MAL Compiler User Guide and in the [GIT repository](https://github.com/mal-lang). MAL is compiled with the following commands:
 
 | Assertion method | Description
