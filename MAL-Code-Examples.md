@@ -116,7 +116,7 @@ category Security {
 }
 
 associations {
-    Computer [computers] * <-- Protect --> 1 [firewall] Firewall
+    Computer [computers] * <-- Protect --> 0..1 [firewall] Firewall
     Computer [computer] * <-- Contains --> * [folder] Folder
     Folder [folder] 1 <-- Contains --> * [subFolder] Folder
 }
