@@ -1,4 +1,4 @@
-# Compiling with _forseeti_ compiler
+# Compiling with _foreseeti_ compiler
 
 ## Installation
 
@@ -42,7 +42,7 @@ This compiles MAL specifications into `.java` source code files. Also compiles t
 # Compiling with _legacy_ compiler
 
 ## Versioning
-_This page documents instructions for the legacy compiler. The documentation for the current foreseeti compiler can be found [here](#compiling-with-forseeti-compiler)_
+_This page documents instructions for the legacy compiler. The documentation for the current foreseeti compiler can be found [here](#compiling-with-foreseeti-compiler)_
 
 ***
 
@@ -371,7 +371,7 @@ public void testExampleCase() {
 }
 ```
 
-# MAL Syntax (Forseeti Compiler)
+# MAL Syntax (Foreseeti Compiler)
 
 _This is the developers' guide to MAL. For technical details, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/)._
 
@@ -452,7 +452,7 @@ MAL specification follows a coding standard similar to Java. Please consider the
 
 # MAL Syntax (Legacy Compiler)
 
-This sections documents the syntax for the legacy compiler. The syntax for the forseeti compiler can be found [here](#mal-syntax-forseeti-compiler).
+This sections documents the syntax for the legacy compiler. The syntax for the foreseeti compiler can be found [here](#mal-syntax-foreseeti-compiler).
 
 ## Language Constituents
 
