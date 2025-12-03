@@ -1,24 +1,21 @@
-_This is the developers' guide to MAL. For technical details, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/)._
-
 # Versioning
 
-This page documents the latest changes based on the foreseeti MAL compiler. The syntax for the legacy compiler can be found [here](https://github.com/mal-lang/mal-documentation/wiki/Legacy#mal-syntax-legacy-compiler).
+This page documents the latest changes related to the syntax of MAL.
 
 # Language Constituents
 
 The following are commonly used keywords in writing MAL specification:
-* **[define](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#define)** Defines information for entire MAL projects. The syntax is '\#key: "value"', for example '\#version: "1.0.0". The keys \#id and \#version must be present in every project. For more information, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/MAL-language-specification#define).
+* **[define](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#define)** Defines information for entire MAL projects. The syntax is '\#key: "value"', for example '\#version: "1.0.0". The keys \#id and \#version must be present in every project.
 
 * **[include](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#include) "path/to/specification.mal"** Imports another MAL specification. Enables references to assets and elements defined in separate specifications. Paths are relative to the specification with the include statement.
 
 * **[category](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#category)** Similar to a package in Java. A category consists of one or more assets. The category does not bear semantics, it is only there to enable structure for the language developer. 
 
-* **[asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#asset)** Similar to a class in Java. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service). When the MAL compiler generates the Java code from the MAL specifications, an 
-asset is translated into a java class.
+* **[asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#asset)** Similar to a class in Java. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service).
 
 * **[extends](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#extends)** Similar to inheritance in Java. A child asset inherits attack steps and defense mechanisms from its parent. Child steps and mechanisms override their parent counterparts by default if the same names are used. Let expressions and associations are also inherited by extended assets (e.g. we don't need to create the association for an extended asset Linux to another asset Application, if its parent asset Machine is already associated with Application.).
 
-* **[abstract asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#abstract-asset)** Similar to asset except it cannot be instantiated, only extended. An abstract asset need not have a class but its properties are inherited by its children. So, in Java generated code, an abstract asset will not have a class, and its properties are included in each child asset.
+* **[abstract asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#abstract-asset)** Similar to asset except it cannot be instantiated, only extended. An abstract asset need not have a class but its properties are inherited by its children.
 
 * **[user info](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#user-info)** This keyword is used in MAL to provide information for end users about the asset and/or the associated attack step and defense mechanism.
 
