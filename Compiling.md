@@ -25,14 +25,6 @@ mvn test -Dtest=TestMyLanguage#myTestCase
 ```
 Same as `mvn test` except only the test case `myTestCase` defined in `TestMyLanguage.java` is run.
 
-## Build for securiCAD
-```
-mvn clean package -PsecuriCAD
-```
-The result will be a `.jar` file found in `<project>/target`. To skip running tests, add `-Dmaven.test.skip=true`.
-
-Building a securiCAD package requires access to foreseeti's Maven repository. Contact [support@foreseeti.com](mailto:support@foreseeti.com) to request access.
-
 ## Generate Java source
 ```
 mvn generate-test-sources
