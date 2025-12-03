@@ -2,7 +2,7 @@ _This is the developers' guide to MAL. For technical details, see the [MAL compi
 
 # Versioning
 
-This page documents the latest changes based on the foreseeti MAL compiler. The syntax for the legacy compiler can be found [here](https://github.com/mal-lang/mal-documentation/wiki/MAL-Syntax-(legacy)).
+This page documents the latest changes based on the foreseeti MAL compiler. The syntax for the legacy compiler can be found [here](https://github.com/mal-lang/mal-documentation/wiki/Legacy#mal-syntax-legacy-compiler).
 
 # Language Constituents
 
