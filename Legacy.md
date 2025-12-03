@@ -375,8 +375,6 @@ public void testExampleCase() {
 
 _This is the developers' guide to MAL. For technical details, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/)._
 
-# Versioning
-
 This section documents the latest changes based on the foreseeti MAL compiler. The syntax for the legacy compiler can be found [here](#mal-syntax-legacy-compiler).
 
 ## Language Constituents
