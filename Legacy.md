@@ -373,7 +373,7 @@ public void testExampleCase() {
 
 # MAL Syntax (Legacy Compiler)
 
-This page documents the syntax for the legacy compiler. The documentation for the foreseeti compiler is included and can be found [here](https://github.com/mal-lang/mal-documentation/wiki/MAL-Syntax).
+This sections documents the syntax for the legacy compiler. The documentation for the foreseeti compiler is included and can be found [here](https://github.com/mal-lang/mal-documentation/wiki/MAL-Syntax).
 
 ## Language Constituents
 
