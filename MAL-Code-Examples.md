@@ -63,12 +63,6 @@ _This page contains MAL source code examples. For a syntax overview, see [MAL Sy
 
 [-- Let substitution (X().A)](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#let-substitution-xa)
 
-[-- Hidden step](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#hidden-step)
-
-[-- Debug step](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#-debug-step)
-
-[-- Trace origin](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#trace-origin)
-
 [-- Risk type](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#risk-type)
 
 
@@ -89,7 +83,7 @@ category System {
         E! noFirewall
             <- firewall
             -> firewallBypassed
-        | firewallBypassed @hidden
+        | firewallBypassed
             -> access
         | vulnerability
             -> compromise
@@ -677,132 +671,6 @@ Asset Computer
 }
 // Interpretation
 Refers to all folders associated with computer assets. Recursively follows all subFolder associations as far as possible, then, performs access.
-```
-
-### Hidden step
-```
-// Simplified syntax
-| foo @hidden
-  -> bar
-| bar
-
-// Intuition
-The step foo is functional but will not be visualized by securiCAD. The step bar appears normally.
-
-// Example
-Asset Password
-{
-  | guess
-    -> accounts.passwordObtained
-}
-
-Asset MFAToken
-{
-  | steal
-    -> accounts.tokenObtained
-}
-
-Asset Account
-{
-  | passwordObtained @hidden
-    -> compromise
-  | tokenObtained @hidden
-    -> compromise
-  & compromise
-}
-// Interpretation
-Compromising the Account requires both a password and multi-factor authentication token. Guessing the password, stealing the token, and compromising the account will be reported. However, the "helpers" passwordObtained and tokenObtained are informative end users and are, therefore, not visualized.
-```
-
-### Debug step
-```
-// Simplified syntax
-asset HelloWorld
-{
-| step 
-  -> let someAssets = foo /\ bar,
-     someAssets[Foo].test
-}
-
-asset Foo
-{
-| test @debug
-}
-// Intuition
-The step test can be called to control which Foo assets were included after the intersection operation during development. Both someAssets[Foo].test and the test step itself will be removed upon packaging a production version.
-
-// Example
-Asset Computer
-{
-  | findWindowsAndLinux
-    -> let allTargets = computers.operatingSystems[Windows] /\ computers.operatingSystems[Linux],
-       allTargets[Windows].foundWindows
-}
-
-Asset Windows extends OperatingSystem
-{
-  | foundWindows @debug
-}
-
-// Interpretation
-The let expression attempts to find all associated computers with both Windows and Linux installed. Before writing more logic, the foundWindows step is used to test if all Windows hosts were found as expected while testing the language. Since foundWindows has no value outside of testing, it can be omitted when shipping for securiCAD.
-```
-
-### Trace origin
-```
-// Simplified syntax
-asset Gamma
-{
-  & activate @trace
-  | calledByAlpha
-    -> activate
-  | calledByBeta
-    -> activate
-}
-
-asset Alpha
-{
-  | goToBeta
-    -> let allBeta = allGamma.allBeta,
-       let someBeta = myBeta /\ allBeta,
-       someBeta.calledByAlpha,
-       someBeta.foo
-}
-
-asset Beta
-  | foo
-    -> myGamma.calledByBeta
-
-// Intuition
-Alpha can only reach Beta through Gamma. However, the path resulting from someBeta would only display Alpha->Beta. The involved Gamma assets would be omitted, even with the activate step in place. However, by tracing activate, securiCAD will show all relationships between Alpha, Beta, and Gamma.
-
-// Example
-
-asset Policy {
-  & satisfy @trace
-  | calledByUser
-    -> satisfy
-  | calledByHost
-    -> satisfy
-}
-
-asset User {
-  let effectivePolicies = policies
-  let policyReachableHosts = policies.hosts
-
-  | compromise
-    -> effectivePolicies.calledByUser,
-       policyReachableHosts.connect
-}
-
-asset Host {
-  let effectivePolicies = policies
-  | connect
-    -> effectivePolicies.calledByHost
-
-}
-// Interpretation
-The security Policy determines which Host machines any User may communicate with. However, policyReachableHosts.connect only provides the path User->Host and omits the offending Policy. Therefore, the satisfy step is traced in the Policy asset.
 ```
 
 ### Risk type
