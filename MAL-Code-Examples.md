@@ -68,7 +68,7 @@ _This page contains MAL source code examples. For a syntax overview, see [MAL Sy
 
 # Basic MAL Example
 
-MAL, like other languages, has its own syntax and alphabet of symbols. Each asset may have attack or defense steps, and can have associations between each other. The MAL symbols can be seen below. The associations between assets follow the structure of UML class diagrams, where associations are bound to types with cardinalities.
+MAL, like other languages, has its own syntax and alphabet of symbols. Each asset may have attack or defense steps, and can have associations between each other. The MAL symbols can be seen below. The associations between assets follow the structure of UML class diagrams, where associations are bound to roles with cardinalities.
 
 ```
 category System {
