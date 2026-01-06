@@ -1,3 +1,5 @@
+This description is old and should be disregarded unless you _really, really_ know why you are here!
+
 # Compiling with _foreseeti_ compiler
 
 ## Installation
