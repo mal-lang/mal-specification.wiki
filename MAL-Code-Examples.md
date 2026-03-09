@@ -37,6 +37,8 @@ _This page contains MAL source code examples. For a syntax overview, see [MAL Sy
 
 [-- Append (+>)](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#append-)
 
+[-- Detector (!)](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#detector-)
+
 [-- OR-step (|)](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#or-step-)
 
 [-- AND-step (&)](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#and-step)
@@ -430,6 +432,46 @@ asset Linux
 
 //Interpretation
 If a system is infected with spyware, the user's keystrokes may be logged. Additionally, it is assumed that spyware might both log keystrokes and read the Bash history file on Linux systems.
+```
+
+### Detector (!)
+
+```
+// Simplified syntax
+asset AssetA
+{
+  | step
+    ! detectorName (associated_item.step contextLabel) [tpr: 0.9, fpr: 0.01] 
+    -> associated_item.step
+}
+
+asset AssetB
+{
+  | step
+}
+// Intuition
+The detector maps an attack step to a log rule containing a name, a context and optionally true/false positive rates.
+Detectors are relevant when running simulations which should generate logs.
+
+// Example
+asset Computer
+{
+  | hack
+    -> os.hack
+}
+
+asset OS
+{
+  | hack
+    ! OS_is_hacked (computer.hack on_computer) [tpr: 0.9, fpr: 0.02]
+}
+
+//Interpretation
+If an OS is hacked, a log should be generated containing:
+- name 'OS_is_hacked'
+- context containing the Computer asset which was hacked
+- The log has a true positive rate of 0.9 which means it will not be generated 10% of times it triggers
+- The log has a false positive rate of 0.02 which means it will be generated 2% of times it is not triggered
 ```
 
 ### OR-step (|)
