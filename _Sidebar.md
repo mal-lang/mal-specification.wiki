@@ -1,4 +1,4 @@
 - [Home](Home)
-- [MAL Syntax](MAL_Syntax)
-- [MAL Code Examples](MAL_Code_Examples)
+- [MAL Syntax](MAL-Syntax)
+- [MAL Code Examples](MAL-Code-Examples)
 - [Legacy](Legacy)
