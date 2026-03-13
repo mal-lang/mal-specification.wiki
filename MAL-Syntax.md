@@ -25,7 +25,8 @@ The following are commonly used keywords in writing MAL specification:
 
 * **[let](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#let)** This keyword is used to associate a given expression with a specific reusable name. The syntax is 'let \<nameHere\> = \<MAL expression\>'. Let expressions can be defined within the scope of entire assets, specific attack steps, and defense mechanisms. Let expressions can be referred to across separate assets like attack steps, assuming appropriate associations exist.
 
-* **[association](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#association)** Association is analogous to UML class diagram associations. It denotes a potential bidirectional structural relationship (physical or logical) between two assets. The syntax is 'Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [role2] Asset2'. The \<multiplicity\> of a composite association can be \<1\>, \<1..*\> or \<*\> on the composite end. Role names determine the directional references to other assets used in code. For example, Asset1 references Asset2 as _role2.A_, where A is an attack step. Conversely, Asset2 references Asset1 as _role1.A_. 
+* **[association](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#association)** Association is analogous to UML class diagram associations. It denotes a potential bidirectional structural relationship (physical or logical) between two assets. The syntax is 
+Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [role2] Asset2'. The \<multiplicity\> of a composite association can be \<1\>, \<1..\*\> or \<\*\> on the composite end. Role names determine the directional references to other assets used in code. For example, Asset1 references Asset2 as _role2.A_, where A is an attack step. Conversely, Asset2 references Asset1 as _role1.A_. 
 
 # MAL Symbols
 
