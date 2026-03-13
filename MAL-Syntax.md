@@ -9,17 +9,17 @@ The following are commonly used keywords in writing MAL specification:
 
 * **[include](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#include) "path/to/specification.mal"** Imports another MAL specification. Enables references to assets and elements defined in separate specifications. Paths are relative to the specification with the include statement.
 
-* **[category](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#category)** Similar to a package in Java. A category consists of one or more assets. The category does not bear semantics, it is only there to enable structure for the language developer. 
+* **[category](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#category)** Similar to a package in for instance Java. A category consists of one or more assets. The category does not bear semantics, it is only there to enable structure for the language developer. 
 
-* **[asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#asset)** Similar to a class in Java. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service).
+* **[asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#asset)** Similar to a class in object oriented programming languages. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service).
 
-* **[extends](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#extends)** Similar to inheritance in Java. A child asset inherits attack steps and defense mechanisms from its parent. Child steps and mechanisms override their parent counterparts by default if the same names are used. Let expressions and associations are also inherited by extended assets (e.g. we don't need to create the association for an extended asset Linux to another asset Application, if its parent asset Machine is already associated with Application.).
+* **[extends](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#extends)** Similar to inheritance in object oriented programming languages. A child asset inherits attack steps and defense mechanisms from its parent. Child steps and mechanisms override their parent counterparts by default if the same names are used. Let expressions and associations are also inherited by extended assets (e.g. we don't need to create the association for an extended asset Linux to another asset Application, if its parent asset Machine is already associated with Application.).
 
-* **[abstract asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#abstract-asset)** Similar to asset except it cannot be instantiated, only extended. An abstract asset need not have a class but its properties are inherited by its children.
+* **[abstract asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#abstract-asset)** Similar to object oriented programming languages; the asset cannot be instantiated, only extended. Everything defined on an abstract asset is inherited by its children.
 
 * **[user info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#user-info)** This keyword is used in MAL to provide information for end users about the asset and/or the associated attack step and defense mechanism.
 
-* **[developer info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#developer-info)** This keyword is used by developers of MAL specifications. It tells other MAL writers why the attack step is used and other related information.
+* **[developer info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#developer-info)** This keyword is used by developers of MAL specifications, typically to document reasoning and rationale behind the specification design.
 
 * **[modeler info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#modeler-info)** This keyword is used to provide information to modellers or parser developers. It can be used to communicate assumptions or parsing requirements, which might otherwise be ambiguous.
 
