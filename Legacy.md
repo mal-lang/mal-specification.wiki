@@ -9,7 +9,7 @@ Instructions regarding the MAL compiler and the MAL project structure can be fou
 ## Compilation primer
 _For detailed instructions, see [building exampleLang and running unit tests (exampleLang)](https://github.com/mal-lang/exampleLang/blob/master/README.md#building-examplelang-and-running-the-unit-tests)._
 
-_For instructions regarding how to write tests, see [Instantiating Language Models](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models)._
+_For instructions regarding how to write tests, see [Instantiating Language Models](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models)._
 
 ### Compile and run unit tests
 ```
@@ -88,60 +88,60 @@ Several files will be created in the specified output folder. One of these is th
 # Instantiating Language Models
 
 ## Table of Contents
-[Overview](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#overview)
+[Overview](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#overview)
 
-[The Test File](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#the-test-file)
+[The Test File](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#the-test-file)
 
-[- Setting up](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#setting-up)
+[- Setting up](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#setting-up)
 
-[-- Complete Test File Skeleton](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#complete-test-file-skeleton)
+[-- Complete Test File Skeleton](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#complete-test-file-skeleton)
 
-[-- Dissecting the Test File Skeleton](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#dissecting-the-test-file-skeleton)
+[-- Dissecting the Test File Skeleton](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#dissecting-the-test-file-skeleton)
 
-[--- Package Definition](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#package-definition)
+[--- Package Definition](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#package-definition)
 
-[--- Import Statements](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#import-statements)
+[--- Import Statements](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#import-statements)
 
-[--- Test Class Declaration](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#test-class-declaration)
+[--- Test Class Declaration](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#test-class-declaration)
 
-[--- Test Case Definition](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#test-case-definition)
+[--- Test Case Definition](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#test-case-definition)
 
-[- Writing Test Cases](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#writing-test-cases)
+[- Writing Test Cases](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#writing-test-cases)
 
-[-- Complete Test Case Example](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#complete-test-case-example)
+[-- Complete Test Case Example](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#complete-test-case-example)
 
-[-- Dissecting the Test Case Example](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#dissecting-the-test-case-example)
+[-- Dissecting the Test Case Example](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#dissecting-the-test-case-example)
 
-[--- Instantiating Assets](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#instantiating-assets)
+[--- Instantiating Assets](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#instantiating-assets)
 
-[--- Define Associations](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#define-associations)
+[--- Define Associations](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#define-associations)
 
-[--- Specify Attacker Starting Point(s)](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#specify-attacker-starting-points)
+[--- Specify Attacker Starting Point(s)](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#specify-attacker-starting-points)
 
-[--- Run the Simulation and Test Assertions](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#run-the-simulation-and-test-assertions)
+[--- Run the Simulation and Test Assertions](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#run-the-simulation-and-test-assertions)
 
-[- Assertion Methods](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#assertion-methods)
+[- Assertion Methods](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#assertion-methods)
 
-[- Test Case Styles](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#test-case-styles)
+[- Test Case Styles](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#test-case-styles)
 
-[-- Waterfall](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#waterfall)
+[-- Waterfall](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#waterfall)
 
-[--- Waterfall Example](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#waterfall-example)
+[--- Waterfall Example](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#waterfall-example)
 
-[-- Model-based](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#model-based)
+[-- Model-based](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#model-based)
 
-[--- Model-based Example](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#model-based-example)
+[--- Model-based Example](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#model-based-example)
 
 ## Overview
-After the MAL specifications are created, it is time to instantiate models and verify the domain-specific language. A model is an instantiation of some assets and the connections between them. Each model created is considered one test case. In the case of MAL, models are instantiated using Java and tests are executed with JUnit. Test case files must, therefore, be [structured accordingly](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#complete-test-file-skeleton). Additionally, test case files must be placed under the `<project>/src/test/java/<Defined>/<Project>/<ID>` directory in accordance with the [Apache Maven project structure](https://github.com/mal-lang/exampleLang#examplelang). Finally, test case filenames must always begin with `Test`, e.g., `TestExampleLang.java`.
+After the MAL specifications are created, it is time to instantiate models and verify the domain-specific language. A model is an instantiation of some assets and the connections between them. Each model created is considered one test case. In the case of MAL, models are instantiated using Java and tests are executed with JUnit. Test case files must, therefore, be [structured accordingly](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#complete-test-file-skeleton). Additionally, test case files must be placed under the `<project>/src/test/java/<Defined>/<Project>/<ID>` directory in accordance with the [Apache Maven project structure](https://github.com/mal-lang/exampleLang#examplelang). Finally, test case filenames must always begin with `Test`, e.g., `TestExampleLang.java`.
 
-[MAL test cases](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#complete-test-case-example) conventionally follow a 4-part structure:
-1. [Instantiate assets as Java objects](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#instantiating-assets).
-2. [Define associations](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#define-associations).
-3. [Specify the attacker's starting point(s)](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#specify-attacker-starting-points).
-4. [Run the simulation and test assertions](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#run-the-simulation-and-test-assertions).
+[MAL test cases](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#complete-test-case-example) conventionally follow a 4-part structure:
+1. [Instantiate assets as Java objects](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#instantiating-assets).
+2. [Define associations](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#define-associations).
+3. [Specify the attacker's starting point(s)](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#specify-attacker-starting-points).
+4. [Run the simulation and test assertions](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#run-the-simulation-and-test-assertions).
 
-There are two distinct styles of test case definitions, [waterfall](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#waterfall) and [model-based](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#model-based). The waterfall style follows the 4-part structure for every test case. They are easy to write and follow, making it good for beginners. The waterfall style, however, has a lot of redundancy and takes longer to write. The model-based style is more streamlined but potentially more difficult to follow when starting out.
+There are two distinct styles of test case definitions, [waterfall](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#waterfall) and [model-based](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#model-based). The waterfall style follows the 4-part structure for every test case. They are easy to write and follow, making it good for beginners. The waterfall style, however, has a lot of redundancy and takes longer to write. The model-based style is more streamlined but potentially more difficult to follow when starting out.
 
 ## The Test File
 ### Setting Up
@@ -281,7 +281,7 @@ Computer.addUsers(alice);
 // alice.addComputers(computer); // Same association, reverse direction.
 ```
 
-Every asset has an automatically generated add function for each association. The function names are determined by the [roles](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#association) defined in the MAL specifications. Add functions always have the form `add<Role>`, where the first letter of the role name is _always capitalized_.
+Every asset has an automatically generated add function for each association. The function names are determined by the [roles](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#association) defined in the MAL specifications. Add functions always have the form `add<Role>`, where the first letter of the role name is _always capitalized_.
 
 ##### Specify Attacker Starting Point(s)
 ```
@@ -299,7 +299,7 @@ attacker.attack();
 computer.hacked.assertCompromisedInstantaneously();
 alice.hacked.assertCompromisedInstantaneously();
 ```
-Calling `attack()` for the Attacker object without parameters starts the simulation. **Nothing will happen unless this is called**. The last step is to write [assertion clauses](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#assertion-methods). These check whether the specified attack steps were reachable or unreachable. The test succeeds if all results conformed to the assertions. The test fails if at least one contradiction is produced. In this example, the attacker starts by attempting to hack a computer. The assertion checks if the corresponding `compromised` step was reached as expected. Then, it checks whether the user, Alice, was `hacked` as a result.
+Calling `attack()` for the Attacker object without parameters starts the simulation. **Nothing will happen unless this is called**. The last step is to write [assertion clauses](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#assertion-methods). These check whether the specified attack steps were reachable or unreachable. The test succeeds if all results conformed to the assertions. The test fails if at least one contradiction is produced. In this example, the attacker starts by attempting to hack a computer. The assertion checks if the corresponding `compromised` step was reached as expected. Then, it checks whether the user, Alice, was `hacked` as a result.
 
 ### Assertion Methods
 | Assertion method | Description
@@ -313,7 +313,7 @@ Calling `attack()` for the Attacker object without parameters starts the simulat
 
 ### Test Case Styles
 #### Waterfall
-The waterfall style is when the 4-step structure is repeated for every test case. It is also the same one demonstrated on this page. Waterfall test cases are easy to write and follow. However, they tend to be lengthy and contain a lot of redundancy. The waterfall style is, therefore, only recommended for practicing the basics. Other styles, such as the [model-based style](https://github.com/mal-lang/mal-documentation/wiki/Instantiating-Language-Models#model-based), should be used eventually.
+The waterfall style is when the 4-step structure is repeated for every test case. It is also the same one demonstrated on this page. Waterfall test cases are easy to write and follow. However, they tend to be lengthy and contain a lot of redundancy. The waterfall style is, therefore, only recommended for practicing the basics. Other styles, such as the [model-based style](https://github.com/mal-lang/mal-specification/wiki/Instantiating-Language-Models#model-based), should be used eventually.
 
 ##### Waterfall Example
 ```
@@ -382,48 +382,48 @@ This section documents the latest changes based on the foreseeti MAL compiler. T
 ## Language Constituents
 
 The following are commonly used keywords in writing MAL specification:
-* **[define](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#define)** Defines information for entire MAL projects. The syntax is '\#key: "value"', for example '\#version: "1.0.0". The keys \#id and \#version must be present in every project. For more information, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/MAL-language-specification#define).
+* **[define](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#define)** Defines information for entire MAL projects. The syntax is '\#key: "value"', for example '\#version: "1.0.0". The keys \#id and \#version must be present in every project. For more information, see the [MAL compiler wiki](https://github.com/mal-lang/malcompiler/wiki/MAL-language-specification#define).
 
-* **[include](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#include) "path/to/specification.mal"** Imports another MAL specification. Enables references to assets and elements defined in separate specifications. Paths are relative to the specification with the include statement.
+* **[include](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#include) "path/to/specification.mal"** Imports another MAL specification. Enables references to assets and elements defined in separate specifications. Paths are relative to the specification with the include statement.
 
-* **[category](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#category)** Similar to a package in Java. A category consists of one or more assets. The category does not bear semantics, it is only there to enable structure for the language developer. 
+* **[category](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#category)** Similar to a package in Java. A category consists of one or more assets. The category does not bear semantics, it is only there to enable structure for the language developer. 
 
-* **[asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#asset)** Similar to a class in Java. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service). When the MAL compiler generates the Java code from the MAL specifications, an 
+* **[asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#asset)** Similar to a class in Java. An asset could represent physical objects (e.g., a network router) or logical objects (e.g., Credentials, or a Network Service). When the MAL compiler generates the Java code from the MAL specifications, an 
 asset is translated into a java class.
 
-* **[extends](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#extends)** Similar to inheritance in Java. A child asset inherits attack steps and defense mechanisms from its parent. Child steps and mechanisms override their parent counterparts by default if the same names are used. Let expressions and associations are also inherited by extended assets (e.g. we don't need to create the association for an extended asset Linux to another asset Application, if its parent asset Machine is already associated with Application.).
+* **[extends](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#extends)** Similar to inheritance in Java. A child asset inherits attack steps and defense mechanisms from its parent. Child steps and mechanisms override their parent counterparts by default if the same names are used. Let expressions and associations are also inherited by extended assets (e.g. we don't need to create the association for an extended asset Linux to another asset Application, if its parent asset Machine is already associated with Application.).
 
-* **[abstract asset](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#abstract-asset)** Similar to asset except it cannot be instantiated, only extended. An abstract asset need not have a class but its properties are inherited by its children. So, in Java generated code, an abstract asset will not have a class, and its properties are included in each child asset.
+* **[abstract asset](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#abstract-asset)** Similar to asset except it cannot be instantiated, only extended. An abstract asset need not have a class but its properties are inherited by its children. So, in Java generated code, an abstract asset will not have a class, and its properties are included in each child asset.
 
-* **[user info](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#user-info)** This keyword is used in MAL to provide information for end users about the asset and/or the associated attack step and defense mechanism.
+* **[user info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#user-info)** This keyword is used in MAL to provide information for end users about the asset and/or the associated attack step and defense mechanism.
 
-* **[developer info](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#developer-info)** This keyword is used by developers of MAL specifications. It tells other MAL writers why the attack step is used and other related information.
+* **[developer info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#developer-info)** This keyword is used by developers of MAL specifications. It tells other MAL writers why the attack step is used and other related information.
 
-* **[modeler info](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#modeler-info)** This keyword is used to provide information to modellers or parser developers. It can be used to communicate assumptions or parsing requirements, which might otherwise be ambiguous.
+* **[modeler info](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#modeler-info)** This keyword is used to provide information to modellers or parser developers. It can be used to communicate assumptions or parsing requirements, which might otherwise be ambiguous.
 
-* **[let](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#let)** This keyword is used to associate a given expression with a specific reusable name. The syntax is 'let \<nameHere\> = \<MAL expression\>'. Let expressions can be defined within the scope of entire assets, specific attack steps, and defense mechanisms. Let expressions can be referred to across separate assets like attack steps, assuming appropriate associations exist.
+* **[let](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#let)** This keyword is used to associate a given expression with a specific reusable name. The syntax is 'let \<nameHere\> = \<MAL expression\>'. Let expressions can be defined within the scope of entire assets, specific attack steps, and defense mechanisms. Let expressions can be referred to across separate assets like attack steps, assuming appropriate associations exist.
 
-* **[association](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#association)** Association is analogous to UML class diagram associations. It denotes a potential bidirectional structural relationship (physical or logical) between two assets. The syntax is 'Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [role2] Asset2'. The multiplicity of a composite association can be [1], [1..*] or [\*] on the composite end. Role names determine the directional references to other assets used in code. For example, Asset1 references Asset2 as _role2.A_, where A is an attack step. Conversely, Asset2 references Asset1 as _role1.A_. 
+* **[association](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#association)** Association is analogous to UML class diagram associations. It denotes a potential bidirectional structural relationship (physical or logical) between two assets. The syntax is 'Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [role2] Asset2'. The multiplicity of a composite association can be [1], [1..*] or [\*] on the composite end. Role names determine the directional references to other assets used in code. For example, Asset1 references Asset2 as _role2.A_, where A is an attack step. Conversely, Asset2 references Asset1 as _role1.A_. 
 
 ## MAL Symbols
 
 | Symbol | Meaning | Description |
 | --- | --- | --- |
-| -> | [Leads to](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#leads-to--) | The successful compromise of this attack step allows the attacker to consequently compromise further attack steps. Also specifies steps affected by defenses and existence checks. |
-|  +> | [Append](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#append-) | Child assets only. When parent and child assets have overlapping elements, e.g. _\| access_, the expressions defined for the child _access_ are appended to those of the parent _access_. The child expressions will otherwise override those of the parent.
-| \| | [OR](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#or-step-) | An OR attack step A can be reached if any of the attack steps which refers to A is reached.
-| & | [AND](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#and-step-) | An AND attack step A can be reached only if all of the attack steps which refer to A are reached.
-| \# | [Defense](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#defense-) | As opposed to attack steps defenses are boolean. A defense step represents the countermeasure of an attack step (e.g., passwordBruteForce attack step can be defended by twoFactorAuthentications defense step). While declaring an asset, it is possible to either enable or disable a defense step by setting the defense step to either TRUE or FALSE. It is also possible to assign a Bernoulli distribution to govern the activation.
-| E | [Existence](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#existence-e) | It is used when the existence of connected/associated assets, given by <-, must be checked. The specified attack steps are reachable when at least one designated asset exist.
-| !E | [Non-existence](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#non-existence-e) | Same as Existence, except the specified attack steps are reachable when at least one designated asset does NOT exist.
-| <\- | [Require](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#require--) | Denotes which associated assets are required by the current expression. Used to specify preconditions for Existence and Non-existence. | 
-| [ ]  | [TypeOf](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#typeof-) | Reaching an attack step that traverses a set of assets can now be further specified by child asset if a parent asset has been extended. For example, if Dataflow has children assets Inbound and Outbound, we specify as dataflows[Outbound] 
-| \\/ | [Union](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#union-) | Union operations of same-typed sets. (Backslash + forward slash)
-|  /\\ | [Intersection](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#intersection-) | Intersection operations on same-typed sets. (Forward slash + backslash)
-| - | [Difference](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#difference--) | Difference operations on same-typed sets.
-| X.A | [Collect operator](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#collect-operator-xa) | Attack step A of the asset X is referenced. Other asset X is referenced to reach the attack step A. 
-| X*.A | [Transitive operator](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#transitive-operator-xa) | Recursively follow X until the end is reached, then, perform A. For example, _folder.subFolder.subFolder.subFolder.access_ = _folder.subFolder*.access_. Hanging transition are allowed for let expression, e.g., _let allFolders = folders.subFolder*_.
-| X().A | [Let substitution](https://github.com/mal-lang/mal-documentation/wiki/MAL-Code-Examples#let-substitution-xa) | The parentheses after X denote that it refers to the let expression labeled 'X'. A is performed on the assets given by X.
+| -> | [Leads to](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#leads-to--) | The successful compromise of this attack step allows the attacker to consequently compromise further attack steps. Also specifies steps affected by defenses and existence checks. |
+|  +> | [Append](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#append-) | Child assets only. When parent and child assets have overlapping elements, e.g. _\| access_, the expressions defined for the child _access_ are appended to those of the parent _access_. The child expressions will otherwise override those of the parent.
+| \| | [OR](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#or-step-) | An OR attack step A can be reached if any of the attack steps which refers to A is reached.
+| & | [AND](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step-) | An AND attack step A can be reached only if all of the attack steps which refer to A are reached.
+| \# | [Defense](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#defense-) | As opposed to attack steps defenses are boolean. A defense step represents the countermeasure of an attack step (e.g., passwordBruteForce attack step can be defended by twoFactorAuthentications defense step). While declaring an asset, it is possible to either enable or disable a defense step by setting the defense step to either TRUE or FALSE. It is also possible to assign a Bernoulli distribution to govern the activation.
+| E | [Existence](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#existence-e) | It is used when the existence of connected/associated assets, given by <-, must be checked. The specified attack steps are reachable when at least one designated asset exist.
+| !E | [Non-existence](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#non-existence-e) | Same as Existence, except the specified attack steps are reachable when at least one designated asset does NOT exist.
+| <\- | [Require](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#require--) | Denotes which associated assets are required by the current expression. Used to specify preconditions for Existence and Non-existence. | 
+| [ ]  | [TypeOf](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#typeof-) | Reaching an attack step that traverses a set of assets can now be further specified by child asset if a parent asset has been extended. For example, if Dataflow has children assets Inbound and Outbound, we specify as dataflows[Outbound] 
+| \\/ | [Union](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#union-) | Union operations of same-typed sets. (Backslash + forward slash)
+|  /\\ | [Intersection](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#intersection-) | Intersection operations on same-typed sets. (Forward slash + backslash)
+| - | [Difference](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#difference--) | Difference operations on same-typed sets.
+| X.A | [Collect operator](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#collect-operator-xa) | Attack step A of the asset X is referenced. Other asset X is referenced to reach the attack step A. 
+| X*.A | [Transitive operator](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#transitive-operator-xa) | Recursively follow X until the end is reached, then, perform A. For example, _folder.subFolder.subFolder.subFolder.access_ = _folder.subFolder*.access_. Hanging transition are allowed for let expression, e.g., _let allFolders = folders.subFolder*_.
+| X().A | [Let substitution](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#let-substitution-xa) | The parentheses after X denote that it refers to the let expression labeled 'X'. A is performed on the assets given by X.
 | TTC | Time-To-Compromise | TTC is a probability distribution reflects an attacker's ability of compromising an asset. Attack steps can have a TTC to execute. the MAL simulations calculate/aggregate TTC for models/scenarios.
 
 ## Probability Distributions
