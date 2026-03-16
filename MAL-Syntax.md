@@ -40,6 +40,7 @@ Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [ro
 |  +> | [Append](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#append-) | Child assets only. When parent and child assets have overlapping elements, e.g. _\| access_, the expressions defined for the child _access_ are appended to those of the parent _access_. The child expressions will otherwise override those of the parent.
 | \| | [OR](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#or-step-) | An OR attack step A can be compromised if any of the attack steps which refers to A is compromised.
 | & | [AND](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step-) | An AND attack step A can be compromised only if all of the attack steps which refer to A are compromised.
+| TTC | Time-To-Compromise | TTC is a probability distribution reflects an attacker's ability of compromising an attack step. Simulations calculate/aggregate TTC for models/scenarios.
 | \# | [Defense](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#defense-) | A defense step represents the countermeasure of an attack step (e.g., the passwordBruteForce attack step can be defended by a twoFactorAuthentications defense step). In simulations defense steps are governed by defender agents. 
 | E | [Existence](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#existence-e) | Existence conceptually operates as a defense step. It is used when the existence of connected/associated assets, given by <-, must be checked. The associated attack steps are possible to compromise when at least one designated asset exists.
 | !E | [Non-existence](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#non-existence-e) | Same as Existence, except the specified attack steps are possible to compromise when at least one designated asset does NOT exist.
@@ -51,7 +52,7 @@ Asset1 [role1] \<multiplicity1\> \<-- AssociationName --\> \<multiplicity2\> [ro
 | X.A | [Collect operator](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#collect-operator-xa) | Attack step A of the asset X is referenced. Other asset X is referenced to reach the attack step A. 
 | X*.A | [Transitive operator](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#transitive-operator-xa) | Recursively follow X until the end is reached, then, perform A. For example, _folder.subFolder.subFolder.subFolder.access_ = _folder.subFolder*.access_. Hanging transition are allowed for let expression, e.g., _let allFolders = folders.subFolder*_.
 | X().A | [Let substitution](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#let-substitution-xa) | The parentheses after X denote that it refers to the let expression labeled 'X'. A is performed on the assets given by X.
-| TTC | Time-To-Compromise | TTC is a probability distribution reflects an attacker's ability of compromising an asset. Attack steps can have a TTC to execute. the MAL simulations calculate/aggregate TTC for models/scenarios.
+
 
 # Probability Distributions
 
