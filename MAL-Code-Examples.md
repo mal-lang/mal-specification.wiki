@@ -453,7 +453,7 @@ asset AssetB
 }
 // Intuition
 The detector maps an attack step to a log rule containing a name, a context and optionally true/false positive rates.
-Detectors are relevant when running simulations which should generate logs.
+Detectors are relevant when [running simulations](https://github.com/mal-lang/mal-simulator/wiki/Actions-and-effects) which should generate logs.
 
 // Example
 asset Computer
