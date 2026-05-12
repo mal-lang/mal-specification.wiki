@@ -41,9 +41,9 @@ _This page contains MAL source code examples. For a syntax overview, see [MAL Sy
 
 [-- OR-step (|)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#or-step-)
 
-[-- AND-step (&)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step)
+[-- AND-step (&)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step-)
 
-[-- Actions/effects (actions|effects)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step)
+[-- Actions/effects (actions|effects)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#actions--effects-keyword-actioneffect)
 
 [-- Defense (\#)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#defense-)
 
