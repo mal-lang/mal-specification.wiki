@@ -43,6 +43,8 @@ _This page contains MAL source code examples. For a syntax overview, see [MAL Sy
 
 [-- AND-step (&)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step)
 
+[-- Actions/effects (actions|effects)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#and-step)
+
 [-- Defense (\#)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#defense-)
 
 [-- Existence (E)](https://github.com/mal-lang/mal-specification/wiki/MAL-Code-Examples#existence-e)
@@ -518,6 +520,24 @@ Reaching both step1 or step2 is required to reach step3.
 
 //Interpretation
 Attacking an asset with multi-factor authentication requires the attacker to obtain both the password and the additional code, e.g., produced by a separate authenticator or sent via text messages to a user.
+```
+
+### Actions / effects keyword (action|effect)
+
+Every attack step (OR/AND) can be specified as an action or an effect.
+Actions can be performed by an attacker, while effects follows automatically with their parents.
+
+```
+// Simplified syntax
+& attemptStep1
+  -> step1
+| step1
+  -> step2
+& step2
+
+// Intuition
+Compromising `attemptStep1` also leads to `step1` being compromised 
+
 ```
 
 ### Defense (\#)
