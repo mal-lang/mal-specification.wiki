@@ -1,6 +1,6 @@
 On this page we try to keep track of other repos containing work based on or otherwise related to MAL.
 
-- Our sister project, [DynaMAL](https://gitlab.com/kth-ssas/dynamal-group/dynamal-documentation), features logic to update the asset and attack graphs dynamically during simulations based on the attacker's actions.
+- Our sister project, [DynaMAL](https://gitlab.com/kth-ssas/dynamal-group/dynamal-documentation), features logic to update the asset and attack graphs dynamically during simulations based on the attacker's actions. (Parts of the DynaMAL logic is now also featured in MAL here.)
 
 - [NeuroGuard](https://doi.org/10.5281/zenodo.20704643), a framework for training interpretable and explainable Automatic Cyber Defense (ACD) agents. 
 
