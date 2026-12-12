@@ -8,6 +8,6 @@ On this page we try to keep track of other repos containing work based on or oth
 
 - [MALPA](https://github.com/mal-lang/malpa), a framework for detecting and implementing patterns in MAL DSL instance models, with the purpose of automating structural changes in asset configurations as defense mitigations (as a complement to the defense actions encoded in attack graphs).   
 
-- [kubeLang](https://github.com/mackan253/kubeLang), a language for Kubernetes. 
-
 - [MAL detectors](https://github.com/mal-lang/mal-simulator/wiki/Detectors) used for [attack path evidence fusion](https://github.com/isakhertin/MasterThesis_DetectorsLang).
+
+- [kubeLang](https://github.com/mackan253/kubeLang), a language for Kubernetes. 
